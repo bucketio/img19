@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="230" viewBox="0 0 760 230" role="img" aria-labelledby="title">
+  <title id="title">IPv4 forwarding across two Ethernet links</title>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto" viewBox="0 0 8 8">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#222"/>
+    </marker>
+  </defs>
+  <style>
+    text { font: 17px 'Liberation Sans', Arial, sans-serif; fill: #181818; }
+    .small { font-size: 14px; }
+    .line { fill: none; stroke: #222; stroke-width: 1.4; }
+    .arrow { marker-end: url(#arrow); }
+  </style>
+  <rect width="760" height="230" fill="#fff"/>
+  <rect x="24" y="90" width="122" height="52" class="line"/>
+  <rect x="294" y="90" width="172" height="52" fill="#eee" stroke="#222" stroke-width="1.4"/>
+  <rect x="614" y="90" width="122" height="52" class="line"/>
+  <path d="M146 116 H292 M466 116 H612" class="line arrow"/>
+  <g text-anchor="middle">
+    <text x="380" y="28">Destination IP: 10.1.2.3</text>
+    <text x="85" y="122">Source host</text>
+    <text x="380" y="122">Router</text>
+    <text x="675" y="113">Next hop</text>
+    <text x="675" y="132" class="small">192.168.1.1</text>
+    <text x="220" y="72" class="small">TTL = 64</text>
+    <text x="540" y="72" class="small">TTL = 63</text>
+    <text x="220" y="165" class="small">MAC: host → ingress</text>
+    <text x="540" y="165" class="small">MAC: egress → next hop</text>
+    <text x="380" y="211" class="small">IPv4 header checksum updated</text>
+  </g>
+</svg>
